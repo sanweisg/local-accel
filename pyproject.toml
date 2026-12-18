@@ -1,0 +1,15 @@
+[project]
+name = "local-accel"
+version = "0.1.0"
+description = "Local-only multi-connection download accelerator: Range-splitting HTTP proxy, HLS parallel downloader, Steam helper"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "requests",
+    "cryptography",
+]
+
+[project.scripts]
+local-accel = "accel:main"
+range-proxy = "range_proxy:main"
